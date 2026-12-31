@@ -1,4 +1,4 @@
-[下载 DMG / Download DMG](./Direct-Connect-Console.dmg?raw=1)
+[下载 DMG / Download DMG](https://github.com/baadef00-tech/direct-connect-console/raw/refs/heads/main/Direct-Connect-Console.dmg)
 
 [中文](#直连控制台) | [English](#direct-connect-console-english) | [日本語](#direct-connect-console日本語) | [한국어](#direct-connect-console한국어)
 
