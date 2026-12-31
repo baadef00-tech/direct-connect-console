@@ -1,3 +1,5 @@
+[下载 DMG / Download DMG](./Direct-Connect-Console.dmg?raw=1)
+
 [中文](#直连控制台) | [English](#direct-connect-console-english) | [日本語](#direct-connect-console日本語) | [한국어](#direct-connect-console한국어)
 
 | 项目 / Item / 項目 / 항목 | 信息 / Details / 情報 / 정보 |
@@ -24,7 +26,7 @@
 
 ## 安装与使用
 
-打开仓库中的“直连控制台.dmg”，将“直连控制台.app”拖入 Applications 文件夹或桌面。
+打开仓库中的“Direct-Connect-Console.dmg”，将“直连控制台.app”拖入 Applications 文件夹或桌面。
 
 应用内置核心路由引擎，拖出后即可独立运行。打开应用后，可通过“添加软件”或“常用预设”选择需要直连的软件。
 
@@ -46,7 +48,7 @@ Stopping the service requires a second confirmation. Routes can be synchronized 
 
 ## Installation and use
 
-Open “直连控制台.dmg” from this repository and drag “直连控制台.app” to Applications or the desktop.
+Open “Direct-Connect-Console.dmg” from this repository and drag “直连控制台.app” to Applications or the desktop.
 
 The core routing engine is bundled in the app, which can run independently after being copied out. Use “Add Software” or “Common Presets” to select apps for direct connection.
 
@@ -68,7 +70,7 @@ Sunlogin（向日葵）の直接接続プリセットとアプリのカスタム
 
 ## インストールと使い方
 
-このリポジトリの「直连控制台.dmg」を開き、「直连控制台.app」を Applications フォルダまたはデスクトップへドラッグします。
+このリポジトリの「Direct-Connect-Console.dmg」を開き、「直连控制台.app」を Applications フォルダまたはデスクトップへドラッグします。
 
 コアのルーティングエンジンはアプリに内蔵されており、コピー後は単体で実行できます。起動後、「添加软件」または「常用预设」から直接接続するアプリを選択します。
 
@@ -90,6 +92,6 @@ Sunlogin(向日葵) 직접 연결 프리셋과 사용자 지정 앱 선택을 �
 
 ## 설치 및 사용
 
-이 저장소의 「直连控制台.dmg」를 열고 「直连控制台.app」을 Applications 폴더 또는 데스크톱으로 드래그합니다.
+이 저장소의 「Direct-Connect-Console.dmg」를 열고 「直连控制台.app」을 Applications 폴더 또는 데스크톱으로 드래그합니다.
 
 핵심 라우팅 엔진이 앱에 포함되어 있어 복사 후 독립적으로 실행할 수 있습니다. 실행 후 「添加软件」 또는 「常用预设」에서 직접 연결할 앱을 선택합니다.
